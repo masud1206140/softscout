@@ -20,6 +20,13 @@ import json  # noqa: E402
 LANGS = ("en", "bn")
 
 
+def asset_version(name):
+    # Short hash of the file so browsers fetch the new copy after every change.
+    import hashlib
+    with open(os.path.join(ROOT, "assets", name), "rb") as f:
+        return hashlib.sha256(f.read()).hexdigest()[:8]
+
+
 def url(lang, slug):
     base = "/" if lang == "en" else "/bn/"
     return base + (slug + "/" if slug else "")
@@ -117,10 +124,10 @@ def page(lang, slug, data, is_404=False, nav_current=None, jsonld=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Hind+Siliguri:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v={asset_version("site.css")}">
 {"".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False).replace("</", "<\\/")}</script>' for j in (jsonld or []))}
 <script>document.documentElement.classList.add("js")</script>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v={asset_version("site.js")}" defer></script>
 </head>
 <body class="lang-{lang}">
 <a class="skip" href="#main">{escape(ui["skip"])}</a>

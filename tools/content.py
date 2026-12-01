@@ -475,7 +475,7 @@ PAGES["contact"] = {
 <section class="block contact-card">
   <p class="contact-email"><span id="addr">{EMAIL}</span></p>
   <p class="contact-ways">
-    <a class="btn btn-icon" href="{GMAIL}" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Email us</a>
+    <a class="btn btn-icon" href="{GMAIL}" target="_blank" rel="noopener"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Email us</a>
     <button class="btn btn-quiet copy-btn" type="button" data-copy="{EMAIL}" data-done="Copied" data-manual="The address is selected. Press Ctrl+C (or ⌘+C) to copy it." hidden>Copy address</button>
   </p>
   <p class="small copy-status" role="status" aria-live="polite"></p>
@@ -502,7 +502,7 @@ PAGES["contact"] = {
 <section class="block contact-card">
   <p class="contact-email"><span id="addr">{EMAIL}</span></p>
   <p class="contact-ways">
-    <a class="btn btn-icon" href="{GMAIL}" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>ইমেইল করুন</a>
+    <a class="btn btn-icon" href="{GMAIL}" target="_blank" rel="noopener"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>ইমেইল করুন</a>
     <button class="btn btn-quiet copy-btn" type="button" data-copy="{EMAIL}" data-done="কপি হয়েছে" data-manual="ঠিকানাটি সিলেক্ট করা হয়েছে। কপি করতে Ctrl+C (বা ⌘+C) চাপুন।" hidden>ঠিকানা কপি করুন</button>
   </p>
   <p class="small copy-status" role="status" aria-live="polite"></p>
