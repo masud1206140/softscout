@@ -29,6 +29,14 @@ def mailto(lang):
     return f"mailto:{SITE['email']}?subject=" + urllib.parse.quote(MAILTO_SUBJECT[lang])
 
 
+def compose_links(lang):
+    to = SITE["email"]
+    subj = urllib.parse.quote(MAILTO_SUBJECT[lang])
+    gmail = f"https://mail.google.com/mail/?view=cm&fs=1&to={to}&su={subj}"
+    outlook = f"https://outlook.live.com/mail/0/deeplink/compose?to={to}&subject={subj}"
+    return gmail, outlook
+
+
 def logo():
     # Magnifier over a check mark: "scouting" for problems.
     return ('<svg class="mark" viewBox="0 0 32 32" aria-hidden="true">'
@@ -74,8 +82,11 @@ def page(lang, slug, data, is_404=False, nav_current=None, jsonld=None):
     alt_links += f'<link rel="alternate" hreflang="x-default" href="{SITE["domain"]}{url("en", slug)}">'
     if is_404:
         alt_links = ""
-    body = data["body"].replace("{EMAIL}", SITE["email"]).replace(
-        "{SUBJ}", urllib.parse.quote(MAILTO_SUBJECT[lang]))
+    gmail, outlook = compose_links(lang)
+    body = (data["body"].replace("{EMAIL}", SITE["email"])
+            .replace("{SUBJ}", urllib.parse.quote(MAILTO_SUBJECT[lang]))
+            .replace("{GMAIL}", escape(gmail)).replace("{OUTLOOK}", escape(outlook)))
+    contact = url(lang, "contact")
 
     hero_extra = ""
     hero_cls = "hero"
@@ -84,7 +95,7 @@ def page(lang, slug, data, is_404=False, nav_current=None, jsonld=None):
         hero_extra = sheet_html(lang)
     ctas = ""
     if "cta" in data:
-        ctas = (f'<p class="ctas"><a class="btn" href="{mailto(lang)}">{escape(data["cta"])}</a>'
+        ctas = (f'<p class="ctas"><a class="btn" href="{contact}">{escape(data["cta"])}</a>'
                 f'<a class="btn btn-quiet" href="{url(lang, "services")}">{escape(data["cta2"])}</a></p>')
 
     lang_switch_href = url(other, "" if is_404 else slug)
@@ -127,7 +138,7 @@ def page(lang, slug, data, is_404=False, nav_current=None, jsonld=None):
     </ul>
     <div class="side-foot">
       <a class="lang" href="{lang_switch_href}" hreflang="{other}" lang="{other}" aria-label="{escape(ui["lang_label"])}">{escape(ui["lang_name"])}</a>
-      <a class="side-mail" href="{mailto(lang)}">{SITE["email"]}</a>
+      <a class="side-mail" href="{contact}">{SITE["email"]}</a>
     </div>
   </nav>
 </header>
@@ -143,7 +154,7 @@ def page(lang, slug, data, is_404=False, nav_current=None, jsonld=None):
   {body}
   <footer class="foot">
     <p>{escape(ui["footer"])}</p>
-    <p><a href="{mailto(lang)}">{SITE["email"]}</a></p>
+    <p><a href="{contact}">{SITE["email"]}</a></p>
   </footer>
 </main>
 </div>

@@ -104,7 +104,7 @@ PAGES[""] = {
         "desc": "SoftScout tests websites and apps, finds the customers most likely to buy, and keeps your content and ads accurate and current.",
         "h1": "Find what's broken on your website. Then bring the right customers to it.",
         "lead": "SoftScout tests websites and apps the way your customers use them, works out who your best customers are, and keeps your content and ads accurate.",
-        "cta": "Email us about your website",
+        "cta": "Contact us about your website",
         "cta2": "See our services",
         "body": """
 <section class="block">
@@ -137,7 +137,7 @@ PAGES[""] = {
         "desc": "সফটস্কাউট ওয়েবসাইট ও অ্যাপ টেস্ট করে, সম্ভাব্য সেরা ক্রেতা খুঁজে বের করে, এবং আপনার কনটেন্ট ও বিজ্ঞাপন সঠিক ও হালনাগাদ রাখে।",
         "h1": "আপনার ওয়েবসাইটে কী ভুল আছে খুঁজে বের করুন। তারপর সঠিক ক্রেতাকে সেখানে আনুন।",
         "lead": "সফটস্কাউট আপনার ক্রেতারা যেভাবে ব্যবহার করেন সেভাবেই ওয়েবসাইট ও অ্যাপ টেস্ট করে, আপনার সেরা ক্রেতা কারা তা বের করে, এবং কনটেন্ট ও বিজ্ঞাপন সঠিক রাখে।",
-        "cta": "আপনার ওয়েবসাইট নিয়ে ইমেইল করুন",
+        "cta": "আপনার ওয়েবসাইট নিয়ে যোগাযোগ করুন",
         "cta2": "আমাদের সেবাগুলো দেখুন",
         "body": """
 <section class="block">
@@ -473,8 +473,15 @@ PAGES["contact"] = {
         "lead": "Email us. Tell us your website and what you want checked or improved, and we will reply with a scope and a price.",
         "body": """
 <section class="block contact-card">
-  <p class="contact-email"><a href="mailto:{EMAIL}?subject={SUBJ}">{EMAIL}</a></p>
-  <p><a class="btn" href="mailto:{EMAIL}?subject={SUBJ}">Write an email</a></p>
+  <p class="contact-email"><span id="addr">{EMAIL}</span></p>
+  <p class="contact-ways">
+    <a class="btn" href="{GMAIL}" target="_blank" rel="noopener">Write in Gmail</a>
+    <a class="btn btn-quiet" href="{OUTLOOK}" target="_blank" rel="noopener">Write in Outlook</a>
+    <a class="btn btn-quiet" href="mailto:{EMAIL}?subject={SUBJ}">Use my email app</a>
+    <button class="btn btn-quiet copy-btn" type="button" data-copy="{EMAIL}" data-done="Copied" hidden>Copy address</button>
+  </p>
+  <p class="small copy-status" role="status" aria-live="polite"></p>
+  <p class="small">If nothing opens when you click, copy the address and send an email from any app.</p>
 </section>
 <section class="block">
   <h2>What to include</h2>
@@ -495,8 +502,15 @@ PAGES["contact"] = {
         "lead": "আমাদের ইমেইল করুন। আপনার ওয়েবসাইট এবং কী যাচাই বা উন্নত করতে চান জানান — আমরা কাজের পরিধি ও খরচ জানিয়ে উত্তর দেব।",
         "body": """
 <section class="block contact-card">
-  <p class="contact-email"><a href="mailto:{EMAIL}?subject={SUBJ}">{EMAIL}</a></p>
-  <p><a class="btn" href="mailto:{EMAIL}?subject={SUBJ}">ইমেইল লিখুন</a></p>
+  <p class="contact-email"><span id="addr">{EMAIL}</span></p>
+  <p class="contact-ways">
+    <a class="btn" href="{GMAIL}" target="_blank" rel="noopener">জিমেইলে লিখুন</a>
+    <a class="btn btn-quiet" href="{OUTLOOK}" target="_blank" rel="noopener">আউটলুকে লিখুন</a>
+    <a class="btn btn-quiet" href="mailto:{EMAIL}?subject={SUBJ}">আমার ইমেইল অ্যাপে লিখুন</a>
+    <button class="btn btn-quiet copy-btn" type="button" data-copy="{EMAIL}" data-done="কপি হয়েছে" hidden>ঠিকানা কপি করুন</button>
+  </p>
+  <p class="small copy-status" role="status" aria-live="polite"></p>
+  <p class="small">ক্লিক করলে কিছু না খুললে ঠিকানাটি কপি করে যেকোনো অ্যাপ থেকে ইমেইল পাঠান।</p>
 </section>
 <section class="block">
   <h2>ইমেইলে যা লিখবেন</h2>

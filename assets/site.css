@@ -211,3 +211,9 @@ code { font-size: .92em; }
 .art-list h2 { font-size: 1.3rem; margin-bottom: .35rem; }
 .art-list h2 a { color: var(--ink); text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
 .art-list p { margin: .2rem 0; }
+
+/* Contact options */
+.contact-ways { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0 0 .5rem; }
+button.btn { font: inherit; font-weight: 700; cursor: pointer; }
+.contact-card .contact-email span { user-select: all; }
+.copy-status:empty { display: none; }

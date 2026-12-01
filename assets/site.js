@@ -15,3 +15,22 @@
     if (e.key === "Escape" && side.classList.contains("open")) { set(false); btn.focus(); }
   });
 })();
+
+// "Copy address" button on the Contact page (shown only when copying is possible).
+(function () {
+  var btn = document.querySelector(".copy-btn");
+  if (!btn || !navigator.clipboard) return;
+  btn.hidden = false;
+  var status = document.querySelector(".copy-status");
+  var label = btn.textContent;
+  btn.addEventListener("click", function () {
+    navigator.clipboard.writeText(btn.dataset.copy).then(function () {
+      btn.textContent = btn.dataset.done;
+      if (status) status.textContent = btn.dataset.done + ": " + btn.dataset.copy;
+      setTimeout(function () { btn.textContent = label; }, 2500);
+    }, function () {
+      var r = document.createRange(); r.selectNodeContents(document.getElementById("addr"));
+      var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    });
+  });
+})();
