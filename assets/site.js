@@ -29,8 +29,12 @@
       if (status) status.textContent = btn.dataset.done + ": " + btn.dataset.copy;
       setTimeout(function () { btn.textContent = label; }, 2500);
     }, function () {
+      // Clipboard blocked: select the address, try the older copy command, else ask for Ctrl+C.
       var r = document.createRange(); r.selectNodeContents(document.getElementById("addr"));
       var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      if (status) status.textContent = ok ? btn.dataset.done + ": " + btn.dataset.copy : btn.dataset.manual;
     });
   });
 })();

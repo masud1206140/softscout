@@ -478,7 +478,7 @@ PAGES["contact"] = {
     <a class="btn" href="{GMAIL}" target="_blank" rel="noopener">Write in Gmail</a>
     <a class="btn btn-quiet" href="{OUTLOOK}" target="_blank" rel="noopener">Write in Outlook</a>
     <a class="btn btn-quiet" href="mailto:{EMAIL}?subject={SUBJ}">Use my email app</a>
-    <button class="btn btn-quiet copy-btn" type="button" data-copy="{EMAIL}" data-done="Copied" hidden>Copy address</button>
+    <button class="btn btn-quiet copy-btn" type="button" data-copy="{EMAIL}" data-done="Copied" data-manual="The address is selected. Press Ctrl+C (or ⌘+C) to copy it." hidden>Copy address</button>
   </p>
   <p class="small copy-status" role="status" aria-live="polite"></p>
   <p class="small">If nothing opens when you click, copy the address and send an email from any app.</p>
@@ -507,7 +507,7 @@ PAGES["contact"] = {
     <a class="btn" href="{GMAIL}" target="_blank" rel="noopener">জিমেইলে লিখুন</a>
     <a class="btn btn-quiet" href="{OUTLOOK}" target="_blank" rel="noopener">আউটলুকে লিখুন</a>
     <a class="btn btn-quiet" href="mailto:{EMAIL}?subject={SUBJ}">আমার ইমেইল অ্যাপে লিখুন</a>
-    <button class="btn btn-quiet copy-btn" type="button" data-copy="{EMAIL}" data-done="কপি হয়েছে" hidden>ঠিকানা কপি করুন</button>
+    <button class="btn btn-quiet copy-btn" type="button" data-copy="{EMAIL}" data-done="কপি হয়েছে" data-manual="ঠিকানাটি সিলেক্ট করা হয়েছে। কপি করতে Ctrl+C (বা ⌘+C) চাপুন।" hidden>ঠিকানা কপি করুন</button>
   </p>
   <p class="small copy-status" role="status" aria-live="polite"></p>
   <p class="small">ক্লিক করলে কিছু না খুললে ঠিকানাটি কপি করে যেকোনো অ্যাপ থেকে ইমেইল পাঠান।</p>
