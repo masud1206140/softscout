@@ -475,13 +475,11 @@ PAGES["contact"] = {
 <section class="block contact-card">
   <p class="contact-email"><span id="addr">{EMAIL}</span></p>
   <p class="contact-ways">
-    <a class="btn" href="{GMAIL}" target="_blank" rel="noopener">Write in Gmail</a>
-    <a class="btn btn-quiet" href="{OUTLOOK}" target="_blank" rel="noopener">Write in Outlook</a>
-    <a class="btn btn-quiet" href="mailto:{EMAIL}?subject={SUBJ}">Use my email app</a>
+    <a class="btn btn-icon" href="{GMAIL}" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Send us an email</a>
     <button class="btn btn-quiet copy-btn" type="button" data-copy="{EMAIL}" data-done="Copied" data-manual="The address is selected. Press Ctrl+C (or ⌘+C) to copy it." hidden>Copy address</button>
   </p>
   <p class="small copy-status" role="status" aria-live="polite"></p>
-  <p class="small">If nothing opens when you click, copy the address and send an email from any app.</p>
+  <p class="small">The button opens Gmail in a new tab. Use a different email service? Copy the address and send from there.</p>
 </section>
 <section class="block">
   <h2>What to include</h2>
@@ -504,13 +502,11 @@ PAGES["contact"] = {
 <section class="block contact-card">
   <p class="contact-email"><span id="addr">{EMAIL}</span></p>
   <p class="contact-ways">
-    <a class="btn" href="{GMAIL}" target="_blank" rel="noopener">জিমেইলে লিখুন</a>
-    <a class="btn btn-quiet" href="{OUTLOOK}" target="_blank" rel="noopener">আউটলুকে লিখুন</a>
-    <a class="btn btn-quiet" href="mailto:{EMAIL}?subject={SUBJ}">আমার ইমেইল অ্যাপে লিখুন</a>
+    <a class="btn btn-icon" href="{GMAIL}" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>আমাদের ইমেইল করুন</a>
     <button class="btn btn-quiet copy-btn" type="button" data-copy="{EMAIL}" data-done="কপি হয়েছে" data-manual="ঠিকানাটি সিলেক্ট করা হয়েছে। কপি করতে Ctrl+C (বা ⌘+C) চাপুন।" hidden>ঠিকানা কপি করুন</button>
   </p>
   <p class="small copy-status" role="status" aria-live="polite"></p>
-  <p class="small">ক্লিক করলে কিছু না খুললে ঠিকানাটি কপি করে যেকোনো অ্যাপ থেকে ইমেইল পাঠান।</p>
+  <p class="small">বাটনটি নতুন ট্যাবে জিমেইল খোলে। অন্য ইমেইল সেবা ব্যবহার করেন? ঠিকানাটি কপি করে সেখান থেকে পাঠান।</p>
 </section>
 <section class="block">
   <h2>ইমেইলে যা লিখবেন</h2>

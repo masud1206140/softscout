@@ -217,3 +217,5 @@ code { font-size: .92em; }
 button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 .contact-card .contact-email span { user-select: all; }
 .copy-status:empty { display: none; }
+.btn-icon { display: inline-flex; align-items: center; gap: .5rem; }
+.btn-icon .ico { width: 1.25rem; height: 1.25rem; flex: none; }
